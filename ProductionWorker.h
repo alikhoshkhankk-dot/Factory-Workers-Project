@@ -15,6 +15,8 @@ class ProductionWorker : public Employee
 private:
     int shift;
     double hourlyRate;
+     
+	// Private static member functions for validation
 
     static int checkedShift(int value);
     static double checkedRate(double value);

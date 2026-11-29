@@ -1,7 +1,7 @@
 
 #include "ProductionWorker.h"
 #include <cmath>
-
+// Private static member functions for validation
 int ProductionWorker::checkedShift(int value)
 {
     if (value != 1 && value != 2)
