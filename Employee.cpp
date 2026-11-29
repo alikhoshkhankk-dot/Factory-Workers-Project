@@ -22,7 +22,9 @@ string Employee::checkedText(const string& value,
     }
 
     return value;
+
 }
+// Constructor
 
 Employee::Employee(const string& empName,
     const string& empNumber,
@@ -32,6 +34,7 @@ Employee::Employee(const string& empName,
     hireDate(checkedText(date, "Hire date"))
 {
 }
+
 
 string Employee::getName() const
 {

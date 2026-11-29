@@ -14,6 +14,7 @@ using namespace std;
 
 class Employee
 {
+	// Private data members
 private:
     string name;
     string employeeNumber;

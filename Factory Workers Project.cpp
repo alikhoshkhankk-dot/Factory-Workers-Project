@@ -12,6 +12,7 @@ using namespace std;
 
 int main()
 {
+	// Set output formatting
     cout << fixed << setprecision(2);
 
     try
@@ -81,6 +82,8 @@ int main()
 
         // Demonstrate function hiding
         cout << "\n===== FUNCTION HIDING =====\n";
+
+        
 
         cout << "\nworker.print():\n";
         dayWorker.print();
