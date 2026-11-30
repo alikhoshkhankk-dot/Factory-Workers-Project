@@ -4,6 +4,8 @@
 
 double ShiftSupervisor::checkedAmount(double value,
     const string& fieldName)
+	// Validate that the value is finite and nonnegative
+
 {
     if (!isfinite(value) || value < 0)
     {

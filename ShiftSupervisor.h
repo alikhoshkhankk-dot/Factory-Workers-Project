@@ -12,6 +12,8 @@
 
 class ShiftSupervisor : public Employee
 {
+	// Private data members
+
 private:
     double annualSalary;
     double annualProductionBonus;
