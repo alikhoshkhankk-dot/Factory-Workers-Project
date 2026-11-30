@@ -13,6 +13,8 @@
 
 class TeamLeader : public ProductionWorker
 {
+	// Private data members
+
 private:
     double monthlyBonus;
     double requiredTrainingHours;

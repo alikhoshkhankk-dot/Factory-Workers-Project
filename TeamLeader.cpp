@@ -1,6 +1,7 @@
 
 #include "TeamLeader.h"
 #include <cmath>
+// Private static member functions for validation
 
 double TeamLeader::checkedAmount(double value,
     const string& fieldName)
@@ -30,6 +31,7 @@ TeamLeader::TeamLeader(const string& name,
         checkedAmount(attendedHours, "Attended training hours"))
 {
 }
+// Accessors and mutators
 
 double TeamLeader::getMonthlyBonus() const
 {
